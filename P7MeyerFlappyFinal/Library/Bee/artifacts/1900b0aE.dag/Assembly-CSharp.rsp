@@ -377,6 +377,7 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 "Assets/Scripts/Bird.cs"
 "Assets/Scripts/Column.cs"
+"Assets/Scripts/ColumnPool.cs"
 "Assets/Scripts/GameControl.cs"
 "Assets/Scripts/RepeatingBackground.cs"
 "Assets/Scripts/ScrollingObject.cs"
